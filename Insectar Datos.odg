@@ -1,0 +1,47 @@
+USE st_database;
+
+INSERT INTO registros (
+    nombre_apellido, cedula, fecha_nacimiento, direccion_personal, 
+    empresa_nombre, empresa_actividad, empresa_direccion, 
+    seccion_ingreso, es_mayor, telefono, comentarios, 
+    clave_acceso, reclamo_direccion, reclamo_informe, foto_ruta
+) VALUES 
+('Carlos Eduardo Santana', 'V-15342891', '1983-04-12', 'Sector Las Mercedes, Calle Paéz, Casa 24, La Victoria', 'Inversiones Tech 2026', 'Venta de Tecnología', 'Av. Intercomunal, CC Palma Center', 'Mayores', 'Si', '0412-4567891', 'Registro inicial sin observaciones técnicas.', '$2y$10$e0myZ...encriptada01', 'N/A', 'N/A', 'uploads/foto_carlos.jpg'),
+
+('Mariana del Carmen Uzcátegui', 'V-20114758', '1991-08-24', 'Urb. El Recreo, Vereda 3, Nro 12, Cagua', 'Distribuidora Alimentos OP', 'Logística y Almacén', 'Zona Industrial Santa Rosalía', 'Mayores', 'Si', '0424-3214567', 'El expediente requiere verificación de firma.', '$2y$10$e0myZ...encriptada02', 'N/A', 'N/A', 'uploads/foto_mariana.jpg'),
+
+('Jose Alejandro Pérez', 'V-28456123', '2005-01-15', 'Barrio Guacamaya, Calle Principal, Casa 55, Las Tejerías', 'N/A', 'Estudiante Universitario', 'N/A', 'Adolescentes', 'Si', '0416-7894512', 'Ingreso por beca de estudio asignada.', '$2y$10$e0myZ...encriptada03', 'Calle Principal Las Tejerías', 'Falla de conectividad en el sector asignado.', 'uploads/foto_jose.jpg'),
+
+('Luisana Beatriz Colmenares', 'V-18951234', '1987-11-02', 'Residencias El Centro, Torre B, Apto 4-C, Maracay', 'Corporación Textil Aragua', 'Manufactura de ropa', 'Av. Constitución Oeste', 'Mayores', 'Si', '0414-1234567', 'Documentación completa adjuntada al perfil.', '$2y$10$e0myZ...encriptada04', 'N/A', 'N/A', 'uploads/foto_luisana.jpg'),
+
+('Fernando Gabriel Soto', 'V-22147852', '1993-06-18', 'Urb. Las Delicias, Calle Los Caobos, Qta Mi Refugio', 'Clínica Metropolitana', 'Servicios de Salud', 'Av. Principal de Las Delicias', 'Mayores', 'Si', '0412-9876543', 'Usuario solicita cambio de horario de atención.', '$2y$10$e0myZ...encriptada05', 'N/A', 'N/A', 'uploads/foto_fernando.jpg'),
+
+('Gabriela Sophia Mendoza', 'V-31456987', '2011-09-30', 'Sector La Chapa, Calle 2, Nro 104, La Victoria', 'N/A', 'Estudiante Primaria', 'N/A', 'Niños', 'No', '0416-1112233', 'Representante legal autorizado: María Mendoza.', '$2y$10$e0myZ...encriptada06', 'N/A', 'N/A', 'uploads/foto_gabriela.jpg'),
+
+('Ricardo Javier Ortega', 'V-12456321', '1974-05-14', 'Casco Central, Calle Rivas Dávila, Casa 88', 'Ferretería El Tornillo', 'Comercialización general', 'Calle Rivas Dávila esquina Soublette', 'Mayores', 'Si', '0424-4445566', 'Reingreso al sistema después de actualización.', '$2y$10$e0myZ...encriptada07', 'Calle Rivas Dávila', 'Instalación eléctrica inestable en el local comercial.', 'uploads/foto_ricardo.jpg'),
+
+('Daniela Alejandra Rojas', 'V-25147369', '1996-02-27', 'Urb. Prados de Cagua, Manzana 4, Casa 18', 'Agencia de Envíos Express', 'Transporte y Encomiendas', 'CC Star Center, Local 5', 'Mayores', 'Si', '0412-5558899', 'Fotografía cargada exitosamente mediante el Paso 6.', '$2y$10$e0myZ...encriptada08', 'N/A', 'N/A', 'uploads/foto_daniela.jpg'),
+
+('Manuel Vicente Castellanos', 'V-16741258', '1985-07-09', 'Sector Tamborito, Calle El Canal, Casa 12, Cagua', 'Suministros Hidráulicos', 'Reparación de Bombas', 'Zona Industrial El Taimon', 'Mayores', 'Si', '0414-7771122', 'Ninguna observación crítica.', '$2y$10$e0myZ...encriptada09', 'N/A', 'N/A', 'uploads/foto_manuel.jpg'),
+
+('Patricia Elena Fuentes', 'V-29632581', '2003-10-22', 'Barrio San José, Pasaje 3, Nro 42, Maracay', 'N/A', 'Estudiante de Informática', 'N/A', 'Mayores', 'Si', '0416-3336699', 'Colaboradora técnica de soporte nivel 1.', '$2y$10$e0myZ...encriptada10', 'N/A', 'N/A', 'uploads/foto_patricia.jpg'),
+
+('Andrés Ignacio Miranda', 'V-14258963', '1980-12-05', 'Residencias Base Aragua, Torre Norte, Apto 11-A', 'Consultores Asociados OP', 'Asesoría Contable', 'Av. Bolívar Central', 'Mayores', 'Si', '0412-2224488', 'Perfil auditado por la coordinación principal.', '$2y$10$e0myZ...encriptada11', 'N/A', 'N/A', 'uploads/foto_andres.jpg'),
+
+('Camila Valentina Silva', 'V-32741852', '2013-03-11', 'Urb. Vista Hermosa, Vereda 8, Casa 3, San Mateo', 'N/A', 'Estudiante Educación Básica', 'N/A', 'Niños', 'No', '0424-9993311', 'Representante legal autorizado: Franklin Silva.', '$2y$10$e0myZ...encriptada12', 'N/A', 'N/A', 'uploads/foto_camila.jpg'),
+
+('Santiago Daniel Gutiérrez', 'V-21456123', '1994-07-19', 'Sector El Castor, Calle Los Jabillos, Nro 16', 'Supermercado El Sol', 'Venta de Víveres', 'Av. Loreto, La Victoria', 'Mayores', 'Si', '0414-6662244', 'Registro migrado de la plataforma anterior.', '$2y$10$e0myZ...encriptada13', 'Av. Loreto', 'Falla recurrente en el punto de venta de la caja 3.', 'uploads/foto_santiago.jpg'),
+
+('Valeria Isabel Chirinos', 'V-26987412', '1998-10-04', 'Urb. Valle Verde, Calle C, Qta Margarita', 'Estudio Creativo Digital', 'Diseño Gráfico y Web', 'CC Morichal, Piso 1, Oficina 4', 'Mayores', 'Si', '0412-7773355', 'Verificar credenciales de acceso en el siguiente inicio.', '$2y$10$e0myZ...encriptada14', 'N/A', 'N/A', 'uploads/foto_valeria.jpg'),
+
+('Leonardo Augusto Rondón', 'V-11547896', '1971-01-29', 'Barrio Flores, Calle 4, Casa 67, San Mateo', 'Panadería Central', 'Producción de alimentos', 'Calle Colombia, Frente a la Plaza', 'Mayores', 'Si', '0416-8884422', 'Exento de pago administrativo por convenio.', '$2y$10$e0myZ...encriptada15', 'N/A', 'N/A', 'uploads/foto_leonardo.jpg'),
+
+('Stephanie Nicole Vásquez', 'V-27412589', '2000-08-13', 'Residencias Los Tacariguas, Bloque 2, Apto 1-B', 'Call Center Soluciones', 'Atención Telefónica', 'Zona Industrial Las Tejerías', 'Mayores', 'Si', '0424-1115599', 'Disponibilidad para guardias de fin de semana.', '$2y$10$e0myZ...encriptada16', 'N/A', 'N/A', 'uploads/foto_stephanie.jpg'),
+
+('Yusmerly Coromoto Bolívar', 'V-17456321', '1986-03-25', 'Sector La Julia, Calle Servio Tulio, Nro 33, Turmero', 'Farmacia La Salud', 'Distribución de Medicamentos', 'Av. Intercomunal Turmero', 'Mayores', 'Si', '0412-3339911', 'Comentarios archivados en formato físico adjunto.', '$2y$10$e0myZ...encriptada17', 'N/A', 'N/A', 'uploads/foto_yusmerly.jpg'),
+
+('Jonathan David Castillo', 'V-24569871', '1995-12-08', 'Urb. El Bosque, Calle Las Palmas, Qta Tere, Maracay', 'Taller Mecánico El Chispazo', 'Servicios Automotrices', 'Av. General Páez', 'Mayores', 'Si', '0414-2227733', 'Pendiente actualización de número de contacto secundario.', '$2y$10$e0myZ...encriptada18', 'Av. General Páez', 'Falta de iluminación en el poste público frente al taller.', 'uploads/foto_jonathan.jpg'),
+
+('Bárbara Camila Guerrero', 'V-30258147', '2008-06-02', 'Sector Maletero, Calle Lara, Casa 112, La Victoria', 'N/A', 'Estudiante Bachillerato', 'N/A', 'Adolescentes', 'No', '0416-5556622', 'Autorización firmada por su madre: Carmen Guerrero.', '$2y$10$e0myZ...encriptada19', 'N/A', 'N/A', 'uploads/foto_barbara.jpg'),
+
+('Francisco Javier Ochoa', 'V-9852147', '1965-09-17', 'Casco Central, Av. Gran Mariscal, Nro 45, Cagua', 'Inversiones Ochoa C.A.', 'Bienes Raíces', 'Av. Gran Mariscal, Edif. Centro, Oficina 2', 'Mayores', 'Si', '0424-8881177', 'Registro dorado por antigüedad en el sistema.', '$2y$10$e0myZ...encriptada20', 'N/A', 'N/A', 'uploads/foto_francisco.jpg');

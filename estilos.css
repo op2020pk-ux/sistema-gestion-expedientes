@@ -1,0 +1,213 @@
+:root {
+    --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    --panel-bg: rgba(30, 41, 59, 0.7);
+    --border-color: rgba(255, 255, 255, 0.08);
+    --primary-color: #38bdf8;
+    --primary-hover: #0ea5e9;
+    --success-color: #34d399;
+    --success-hover: #10b981;
+    --danger-color: #f87171;
+    --danger-hover: #ef4444;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg-gradient);
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Barra de Navegación Superior */
+.navbar {
+    width: 100%;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Contenedor Principal Estilo Tarjeta Flotante */
+.container {
+    width: 90%;
+    max-width: 800px;
+    background: var(--panel-bg);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border-color);
+    padding: 40px;
+    border-radius: 24px;
+    margin: 40px 0;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+    margin-top: 0;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 12px;
+    margin-bottom: 30px;
+}
+
+fieldset {
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background: rgba(15, 23, 42, 0.3);
+}
+
+legend {
+    font-weight: 700;
+    color: var(--primary-color);
+    padding: 0 15px;
+    font-size: 1.1rem;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+/* Entradas de Datos e Inputs Premium */
+input[type="text"], input[type="date"], input[type="password"], textarea, select {
+    width: 100%;
+    padding: 12px 16px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+/* Radio Buttons Estilizados */
+.radio-group {
+    background: rgba(15, 23, 42, 0.4);
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+}
+.radio-group:hover {
+    border-color: var(--border-color);
+    background: rgba(15, 23, 42, 0.6);
+}
+.radio-group input[type="radio"] {
+    margin-right: 12px;
+    accent-color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+/* Sistema de Botones Creativos */
+.btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-nav { background: rgba(255, 255, 255, 0.05); color: var(--text-main); border: 1px solid var(--border-color); }
+.btn-nav:hover, .btn-nav.active { background: var(--primary-color); color: #0f172a; border-color: var(--primary-color); }
+
+.btn-primary { background: var(--primary-color); color: #0f172a; }
+.btn-primary:hover { background: var(--primary-hover); transform: translateY(-1px); }
+
+.btn-success { background: var(--success-color); color: #0f172a; }
+.btn-success:hover { background: var(--success-hover); transform: translateY(-1px); }
+
+.btn-danger { background: var(--danger-color); color: #ffffff; }
+.btn-danger:hover { background: var(--danger-hover); transform: translateY(-1px); }
+
+/* Distribución de botones inferiores de flujo */
+.step-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+}
+
+/* Tablas Modernas */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+th, td {
+    padding: 14px 18px;
+    text-align: left;
+}
+th {
+    background: rgba(15, 23, 42, 0.6);
+    color: var(--primary-color);
+    font-weight: 600;
+}
+td {
+    background: rgba(30, 41, 59, 0.4);
+    border-bottom: 1px solid var(--border-color);
+}
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: rgba(30, 41, 59, 0.7); }
